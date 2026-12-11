@@ -1,6 +1,6 @@
-<img src="header.svg?v=2" width="100%" alt="Miguel Albaladejo - Software Engineer · AI Evaluation & Data QA - Cartagena, Spain">
+<img src="header.svg?v=4" width="100%" alt="Miguel Albaladejo - Software Engineer · AI Evaluation & Data QA">
 
-I'm a software engineer, with a BSc in Computer Engineering. I spent seven years in fullstack development, the last four leading a small team, and now I work as a freelance contractor in AI model evaluation. Most of my days go into reviewing, running and testing what coding agents build on open source projects. I'm also doing a Master's in AI and Big Data.
+I'm a software engineer from Cartagena, Spain, with a BSc in Computer Engineering. I spent seven years in fullstack development, the last four leading a small team, and now I work as a freelance contractor in AI model evaluation. Most of my days go into reviewing, running and testing what coding agents build on open source projects. I'm also doing a Master's in AI and Big Data.
 
 <a href="https://github.com/ermask22/evalbench"><img src="evalbench.svg?v=2" width="100%" alt="evalbench - a small benchmark for coding agents, with six tasks in Python, TypeScript, Go and bash, hidden verifiers and wrong patches that look right"></a>
 
